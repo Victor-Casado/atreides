@@ -2,7 +2,7 @@
 
 Atreides is a Scrabble bot I built for the SpacetimeDB hackathon, where it was the top-performing bot. In that game, players win letters in auctions and cash in words for points.
 
-This repo holds one piece of the bot: the word policy in TypeScript. The rest of the bot, including how much it bids and its config, is not here.
+The `main` branch holds one piece of the bot: the word policy in TypeScript. The full bot, including how much it bids, is on the [`exploration/bot-starter`](https://github.com/Victor-Casado/atreides/tree/exploration/bot-starter/bot-starter) branch.
 
 ## What the word policy does
 
