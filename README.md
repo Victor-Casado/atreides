@@ -10,8 +10,8 @@ This repo holds one piece of the bot: the word policy in TypeScript, with its te
 
 - It submits strong words early instead of holding them.
 - When the bot is behind its target score, it lowers the score a word needs as the letter bag empties.
-- When the letter bag is down to its last few tiles, it submits any word worth more than the minimum, to clear the rack.
-- When its balance runs low, it accepts a lower-scoring word to cash in.
+- When the letter bag is down to its last few tiles and the match's current auction is open, it submits any word worth more than the minimum, to clear the rack.
+- When its balance runs low, it can accept a lower-scoring word to cash in.
 - It bids only on the auction the match is currently running, even if the local clock disagrees with the server about when that auction closes.
 
 ## Running the tests
