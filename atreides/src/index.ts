@@ -1,4 +1,4 @@
-// ScrabbleBot bot starter.
+// Atreides: connects to the game's SpacetimeDB database and plays matches.
 //
 // First run (claim an existing bot credential):
 //   1. From the website, your existing team mints a nonce. Or from CLI:
@@ -7,12 +7,10 @@
 //   2. Run the bot with the nonce:
 //      `BOT_NONCE=<code> npm start`
 //      The bot connects fresh, redeems the nonce, and persists its token
-//      to .token (so future runs don't need the nonce).
+//      to .token-<BOT_NAME> (so future runs don't need the nonce).
 //
 // Subsequent runs:
 //   `npm start`  -- uses the saved token.
-//
-// Edit ./src/strategy.ts to customise how your bot bids and plays words.
 
 import {
   DbConnection,

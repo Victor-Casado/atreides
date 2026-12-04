@@ -1,11 +1,9 @@
-// Edit this file to implement your bidding and word-forming strategy.
-
 import { CONFIG } from "./config.js";
 import { decideProfessorBid } from "./professor_policy.js";
 import { decidePhaseBid } from "./phase_strategy.js";
 import { scoreWord } from "./word_scoring.js";
 
-// Standard Scrabble letter values — useful for valuation.
+// Standard Scrabble letter values.
 export const LETTER_VALUE: Record<string, number> = CONFIG.bidding.letterValues;
 
 export interface BidContext {
@@ -22,7 +20,6 @@ export interface BidContext {
 
 /**
  * Decide how much to bid for `letter`. Return 0 to skip.
- * Default: bid the letter's face value plus a small premium if you don't have one yet.
  */
 export function decideBid(ctx: BidContext): number {
   if (CONFIG.bot.name === CONFIG.professor.enabledBotName) {
@@ -38,9 +35,7 @@ export interface WordContext {
 
 /**
  * Try to form a word using letters from `myRack`.
- * Return the word (uppercase) to play, or null to skip.
- *
- * Default strategy: find the highest-scoring playable word in the dictionary.
+ * Return the highest-scoring word (uppercase) the rack can spell, or null to skip.
  */
 export function chooseWord(ctx: WordContext): string | null {
   // Tally rack.
